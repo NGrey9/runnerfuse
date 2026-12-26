@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none';">
   <title>Privacy Policy — RunnerFuse (VeriStack Studio)</title>
   <meta name="description" content="Privacy Policy for the RunnerFuse GitHub App, Companion GitHub Action, and documentation site operated by Nguyen Thanh Nhan / VeriStack Studio (NGrey9).">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -63,8 +65,9 @@
           <p>
             This documentation site (<code>https://ngrey9.github.io/runnerfuse/</code>) is hosted as pure static HTML,
             CSS, and vanilla JavaScript with zero third-party CDNs, zero advertising cookies, and zero behavioral
-            analytics scripts. The interactive CI Loop Cost Calculator executes 100% locally in your browser and sends
-            zero data to any server.
+            analytics scripts. The interactive GitHub Actions Cost &amp; Circuit-Breaker Analyzer and AI CI Loop Cost
+            Calculator execute 100% locally in your browser under a strict Content Security Policy (<code>connect-src 'none'</code>)
+            and send zero data to any server.
           </p>
 
           <h2>3. Self-Hosted vs. Managed GitHub App Data Scope</h2>

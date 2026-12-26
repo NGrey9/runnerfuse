@@ -24,7 +24,8 @@ function loadBrowserCalc() {
 const calc = loadBrowserCalc();
 
 const HTML_FILES = ['index.html', 'privacy.html', 'terms.html', 'refund.html'];
-const ALL_DOCS_FILES = [...HTML_FILES, 'styles.css', 'app.js'];
+const ALL_DOCS_FILES = [...HTML_FILES, 'styles.css', 'app.js', 'favicon.svg'];
+const STRICT_CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none';";
 
 const VOID_TAGS = new Set([
   'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input',
@@ -112,6 +113,7 @@ test('Required OpenSSF, GitHub Marketplace, Docker, Action & GitHub Pages files 
     'action/action.yml',
     'action/dist/index.mjs',
     'docs/.nojekyll',
+    'docs/favicon.svg',
     'docs/index.html',
     'docs/privacy.html',
     'docs/terms.html',
@@ -144,6 +146,8 @@ test('All docs/ HTML pages have balanced tags, zero broken links, and GitHub Pag
     const parsed = inspectHtmlDocument(html, `docs/${file}`);
     assert.ok(parsed.ids.has('nav-toggle'), `docs/${file}: missing #nav-toggle`);
     assert.ok(parsed.ids.has('primary-nav'), `docs/${file}: missing #primary-nav`);
+    assert.ok(html.includes(STRICT_CSP), `docs/${file}: missing required Strict CSP meta directive`);
+    assert.match(html, /<link\b[^>]*rel="icon"[^>]*href="\.\/favicon\.svg"/i, `docs/${file}: missing ./favicon.svg icon link`);
     parsedByFile.set(file, parsed);
   }
 
@@ -291,6 +295,68 @@ test('Interactive AI CI Loop Cost Calculator produces exact BigInt GitHub Action
   assert.equal(linuxBurn.runawayUsd, '$8.00');
   assert.equal(linuxBurn.protectedUsd, '$2.40');
   assert.equal(linuxBurn.savedUsd, '$5.60');
+});
+
+test('v1.1.0 Live GitHub Actions Cost & Circuit-Breaker Analyzer: 3 presets, auto-hardening to 100/100 PASS & XSS-safe reports', () => {
+  assert.equal(calc.ANALYZER_VERSION, '1.1.0');
+  assert.ok(calc.PRESETS['runaway-matrix'], 'missing runaway-matrix preset');
+  assert.ok(calc.PRESETS['supply-chain'], 'missing supply-chain preset');
+  assert.ok(calc.PRESETS['hardened'], 'missing hardened preset');
+
+  // Preset 1: Runaway Matrix & Missing Timeout
+  const p1 = calc.analyzeWorkflowYaml(calc.PRESETS['runaway-matrix'].yaml);
+  assert.equal(p1.metrics.parallelJobsPerRun, 6);
+  assert.equal(p1.metrics.timeoutUnbounded, true);
+  assert.ok(p1.score < 50, `Expected low score for runaway-matrix, got ${p1.score}`);
+  assert.ok(BigInt(p1.metrics.monthlyWasteMicroCents) > 1000n * 100000000n, `Expected > $1,000/mo waste, got ${p1.metrics.monthlyWasteUsd}`);
+  assert.ok(p1.issues.some((i) => i.ruleId === 'RF-FIN-001'), 'missing concurrency rule finding');
+  assert.ok(p1.issues.some((i) => i.ruleId === 'RF-FIN-002'), 'missing timeout-minutes rule finding');
+
+  // Preset 2: Supply-Chain Unpinned Action + Over-Privileged Token
+  const p2 = calc.analyzeWorkflowYaml(calc.PRESETS['supply-chain'].yaml);
+  assert.ok(p2.metrics.unpinnedActionCount >= 3, `Expected >= 3 unpinned actions, got ${p2.metrics.unpinnedActionCount}`);
+  assert.ok(p2.issues.some((i) => i.ruleId === 'RF-SEC-001'), 'missing permissions finding');
+  assert.ok(p2.issues.some((i) => i.ruleId === 'RF-SEC-002'), 'missing unpinned action finding');
+  assert.ok(p2.issues.some((i) => i.ruleId === 'RF-FIN-004'), 'missing runnerfuse guard finding');
+
+  // Preset 3: Hardened Budget-Guarded Workflow
+  const p3 = calc.analyzeWorkflowYaml(calc.PRESETS['hardened'].yaml);
+  assert.equal(p3.score, 100);
+  assert.equal(p3.grade, 'PASS');
+  assert.equal(p3.issues.length, 0);
+  assert.equal(p3.metrics.monthlyWasteUsd, '$0.00');
+
+  // 1-Click Auto-Hardening -> 100/100 PASS on both vulnerable presets
+  for (const key of ['runaway-matrix', 'supply-chain']) {
+    const hardened = calc.hardenWorkflowYaml(calc.PRESETS[key].yaml);
+    const rescan = calc.analyzeWorkflowYaml(hardened);
+    assert.equal(rescan.score, 100, `Hardened ${key} did not reach 100/100: ${JSON.stringify(rescan.issues)}`);
+    assert.equal(rescan.grade, 'PASS');
+    assert.equal(rescan.issues.length, 0);
+    assert.equal(rescan.metrics.unpinnedActionCount, 0);
+    const diff = calc.computeLineDiff(calc.PRESETS[key].yaml, hardened);
+    assert.ok(diff.some((op) => op.type === 'add'), `Expected diff additions for ${key}`);
+  }
+
+  // XSS-safe JSON & Printable HTML report generation
+  const xssYaml = [
+    'name: "<img src=x onerror=window.__xss=1></script><script>alert(1)</script>"',
+    'on: [push, pull_request]',
+    'jobs:',
+    '  build:',
+    '    runs-on: macos-latest',
+    '    steps:',
+    '      - uses: actions/checkout@v4',
+    '      - run: echo "<img src=x onerror=window.__xss=1>"'
+  ].join('\n');
+  const htmlReport = calc.buildPrintableHtmlReport(xssYaml);
+  assert.ok(htmlReport.includes('Content-Security-Policy'), 'Printable HTML report missing CSP');
+  assert.ok(htmlReport.includes('&lt;img src=x onerror=window.__xss=1&gt;'), 'Expected escaped XSS payload in HTML report');
+  assert.doesNotMatch(htmlReport, /<img\b/i, 'Unescaped <img> tag in Printable HTML report');
+  assert.doesNotMatch(htmlReport, /<script\b/i, 'Unescaped <script> tag in Printable HTML report');
+
+  const indexHtml = fs.readFileSync(path.join(DOCS_DIR, 'index.html'), 'utf8');
+  assert.ok(indexHtml.includes('https://ngrey9.github.io/veristack-studio/#services'), 'docs/index.html missing VeriStack Studio #services CTA');
 });
 
 test('Zero-dependency Companion GitHub Action enforces local macOS and max-attempt guards offline', () => {
