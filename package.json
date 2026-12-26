@@ -1,0 +1,50 @@
+{
+  "name": "runnerfuse",
+  "version": "1.0.0",
+  "description": "RunnerFuse — GitHub App & Companion Action: Real-Time AI-Agent CI Loop Circuit Breaker and GitHub Actions FinOps Cost Ledger",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "homepage": "https://ngrey9.github.io/runnerfuse/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NGrey9/runnerfuse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NGrey9/runnerfuse/issues"
+  },
+  "author": "Nguyen Thanh Nhan <nguyennhanqng123@gmail.com> (https://ngrey9.github.io/veristack-studio/)",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node --no-warnings=ExperimentalWarning dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test:unit": "vitest run",
+    "test:repo": "node --test tests/verify-repo.test.mjs",
+    "test": "vitest run && node --test tests/verify-repo.test.mjs",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "github-actions",
+    "finops",
+    "circuit-breaker",
+    "ai-agents",
+    "github-app",
+    "github-marketplace",
+    "ci-cost",
+    "devsecops"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.7.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}

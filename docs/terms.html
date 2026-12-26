@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — RunnerFuse (VeriStack Studio)</title>
+  <meta name="description" content="Terms of Service for the RunnerFuse GitHub App, Companion GitHub Action, MIT open-source distribution, and commercial support services by VeriStack Studio (NGrey9).">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">RF</span>
+        <span>
+          Runner<span class="brand-accent">Fuse</span>
+          <span class="brand-sub">MIT Open Source · VeriStack Studio</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav aria-label="Legal Page Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="./index.html#detectors">Detectors</a></li>
+          <li><a href="./index.html#security">Security</a></li>
+          <li><a href="./privacy.html">Privacy</a></li>
+          <li><a href="./refund.html">Refund Policy</a></li>
+          <li><a class="btn btn-secondary btn-sm" href="./index.html">Back to Home</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="legal-hero">
+      <div class="container">
+        <span class="eyebrow">Effective Date: December 26, 2026</span>
+        <h1>Terms of Service</h1>
+        <p class="hero-lead">
+          Terms governing use of the <strong>RunnerFuse</strong> GitHub App, Companion GitHub Action, documentation, and
+          optional managed or B2B engineering services provided by <strong>Nguyen Thanh Nhan (NGrey9 / VeriStack Studio)</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="container">
+        <article class="legal-card">
+          <h2>1. Service Description &amp; Open-Source License</h2>
+          <p>
+            RunnerFuse provides real-time GitHub Actions spend estimation, AI-agent CI loop detection, automated workflow
+            cancellation, preflight workflow guards, and static workflow YAML linting. The complete RunnerFuse codebase
+            published at <a href="https://github.com/NGrey9/runnerfuse" target="_blank" rel="noopener noreferrer">https://github.com/NGrey9/runnerfuse</a>
+            is licensed under the <strong>MIT License</strong>. Nothing in these Terms restricts your rights under the
+            MIT License when self-hosting the software.
+          </p>
+
+          <h2>2. Active Kill Mode &amp; Operator Responsibility</h2>
+          <p>
+            When configured in <strong>Active Kill Mode</strong> (<code>active_kill</code>), RunnerFuse automatically
+            invokes GitHub's Actions Cancel API when configured loop or spend thresholds are exceeded. We strongly
+            recommend validating thresholds in <strong>Dry-Run Mode</strong> (<code>dry_run</code>) before enabling
+            automatic cancellation on production deployment workflows. Operators retain direct control to reset tripped
+            circuits or grant time-boxed Manual Overrides at any time.
+          </p>
+
+          <h2>3. Free GitHub Marketplace Tier &amp; Commercial Services</h2>
+          <ul>
+            <li><strong>Community &amp; GitHub Marketplace Free Tier ($0):</strong> Available at zero subscription cost under the MIT License for self-hosted deployments and free GitHub App usage.</li>
+            <li><strong>Managed Hosting &amp; Enterprise CI FinOps Rollouts:</strong> Managed hosting onboarding or custom B2B enterprise deployments (<code>$5,500–$15,000</code> fixed-price Statement of Work) are scoped and contracted directly through <a href="https://ngrey9.github.io/veristack-studio/#contact" target="_blank" rel="noopener noreferrer">VeriStack Studio</a>. Refund and warranty terms are detailed in our <a href="./refund.html">Refund Policy</a>.</li>
+          </ul>
+
+          <h2>4. Cost Estimate Disclaimer &amp; Limitation of Liability</h2>
+          <p>
+            RunnerFuse calculates estimated GitHub Actions costs from published per-minute runner rates and webhook
+            timestamps. Official billing amounts, included free-tier minute quotas, and enterprise discounts are
+            determined exclusively by <strong>GitHub, Inc.</strong> RunnerFuse is provided <strong>"AS IS"</strong> as a
+            FinOps safety guardrail and does not guarantee prevention of all third-party cloud or CI charges (for
+            example, due to webhook delivery delays, upstream API outages, or misconfigured thresholds). To the maximum
+            extent permitted by law, total aggregate liability of Nguyen Thanh Nhan / VeriStack Studio arising from
+            RunnerFuse shall not exceed the commercial fees actually paid by you for RunnerFuse in the preceding twelve
+            (12) months (or USD $0 for free/MIT usage).
+          </p>
+
+          <h2>5. Acceptable Use</h2>
+          <p>
+            When using any hosted RunnerFuse endpoint or Companion Action, you agree not to attempt to bypass
+            entitlement controls, probe internal or cloud metadata networks via alert webhook configurations, send
+            abusive or forged webhook payloads, or interfere with service availability.
+          </p>
+
+          <h2>6. AI-Assisted Engineering Transparency</h2>
+          <p>
+            RunnerFuse is engineered and maintained under human architectural oversight by Nguyen Thanh Nhan
+            (<code>NGrey9</code>) with AI-assisted development tooling and verified by deterministic automated test
+            suites running in continuous integration.
+          </p>
+
+          <h2>7. Contact</h2>
+          <p>
+            <strong>Nguyen Thanh Nhan (NGrey9) — VeriStack Studio</strong><br>
+            Email: <a href="mailto:nguyennhanqng123@gmail.com">nguyennhanqng123@gmail.com</a><br>
+            Repository: <a href="https://github.com/NGrey9/runnerfuse" target="_blank" rel="noopener noreferrer">https://github.com/NGrey9/runnerfuse</a><br>
+            Studio: <a href="https://ngrey9.github.io/veristack-studio/#contact" target="_blank" rel="noopener noreferrer">https://ngrey9.github.io/veristack-studio/#contact</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 <strong>Nguyen Thanh Nhan (NGrey9)</strong> · VeriStack Studio</div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./refund.html">Refund Policy</a>
+        <a href="mailto:nguyennhanqng123@gmail.com">nguyennhanqng123@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

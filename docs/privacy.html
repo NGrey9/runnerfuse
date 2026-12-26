@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — RunnerFuse (VeriStack Studio)</title>
+  <meta name="description" content="Privacy Policy for the RunnerFuse GitHub App, Companion GitHub Action, and documentation site operated by Nguyen Thanh Nhan / VeriStack Studio (NGrey9).">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">RF</span>
+        <span>
+          Runner<span class="brand-accent">Fuse</span>
+          <span class="brand-sub">MIT Open Source · VeriStack Studio</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav aria-label="Legal Page Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="./index.html#detectors">Detectors</a></li>
+          <li><a href="./index.html#security">Security</a></li>
+          <li><a href="./terms.html">Terms</a></li>
+          <li><a href="./refund.html">Refund Policy</a></li>
+          <li><a class="btn btn-secondary btn-sm" href="./index.html">Back to Home</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="legal-hero">
+      <div class="container">
+        <span class="eyebrow">Effective Date: December 26, 2026</span>
+        <h1>Privacy Policy</h1>
+        <p class="hero-lead">
+          How <strong>RunnerFuse</strong> — maintained by <strong>Nguyen Thanh Nhan (NGrey9 / VeriStack Studio)</strong> —
+          handles GitHub Actions webhook metadata, self-hosted deployments, and this static documentation site.
+        </p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="container">
+        <article class="legal-card">
+          <h2>1. Zero Source Code &amp; Zero Build Log Storage</h2>
+          <p>
+            RunnerFuse processes GitHub Actions operational webhook metadata only (<code>workflow_run</code>,
+            <code>workflow_job</code>, <code>push</code>, and <code>installation</code> events). RunnerFuse
+            <strong>never</strong> clones, stores, indexes, trains AI models on, or retains your repository source code,
+            secrets, artifacts, or CI build log contents.
+          </p>
+
+          <h2>2. Static Documentation Site — Zero Cookies &amp; Zero Trackers</h2>
+          <p>
+            This documentation site (<code>https://ngrey9.github.io/runnerfuse/</code>) is hosted as pure static HTML,
+            CSS, and vanilla JavaScript with zero third-party CDNs, zero advertising cookies, and zero behavioral
+            analytics scripts. The interactive CI Loop Cost Calculator executes 100% locally in your browser and sends
+            zero data to any server.
+          </p>
+
+          <h2>3. Self-Hosted vs. Managed GitHub App Data Scope</h2>
+          <ul>
+            <li><strong>Self-Hosted MIT Deployments:</strong> When you self-host RunnerFuse on your own infrastructure, 100% of webhook metadata and SQLite WAL FinOps records remain exclusively inside your environment. Zero telemetry is sent to VeriStack Studio.</li>
+            <li><strong>Managed GitHub App / Hosted Instances:</strong> Where an operator connects repositories to a hosted RunnerFuse instance, the service stores only the minimum operational metadata required to calculate CI spend and enforce circuit breakers:
+              <ul>
+                <li>Organization slug, repository identifier (<code>owner/repo</code>), workflow name, branch name, commit SHA, run ID, attempt number, and triggering GitHub login/bot label.</li>
+                <li>Runner labels (e.g., <code>ubuntu-latest</code>, <code>macos-14</code>), job timestamps, calculated billable minutes, and estimated USD spend in micro-cents.</li>
+                <li>Organization circuit breaker policy thresholds, SSRF-validated alert webhook URLs (redacted in UI/API outputs), and tamper-evident SHA-256 audit log entries for cancel, reset, and override actions.</li>
+                <li>Optional billing tier metadata (organization slug, active tier, subscription status) if enrolled in a paid managed tier via Polar.sh.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2>4. Security Controls &amp; Retention</h2>
+          <ul>
+            <li>Incoming GitHub webhooks are authenticated with constant-time HMAC-SHA256 verification (<code>X-Hub-Signature-256</code>) against exact raw request bytes.</li>
+            <li>Production GitHub API calls are locked strictly to <code>https://api.github.com</code> with identifier validation and HTTP redirects disabled.</li>
+            <li>Dashboard and management API endpoints fail closed (HTTP <code>401</code>) when <code>RUNNERFUSE_API_KEY</code> is configured and enforce strict Content Security Policy headers.</li>
+            <li>For hosted accounts, operational ledger records are retained while the installation remains active and deleted within <strong>30 calendar days</strong> of GitHub App uninstallation or written deletion request.</li>
+          </ul>
+
+          <h2>5. Commercial Billing &amp; Merchant of Record</h2>
+          <p>
+            Self-hosting RunnerFuse under the MIT License is free (<code>$0</code>) and requires no payment credentials.
+            For future managed Pro/Scale subscriptions processed through <strong>Polar.sh</strong> (Merchant of Record)
+            or B2B enterprise engagements contracted with VeriStack Studio, payment card details are handled exclusively
+            by the payment processor — RunnerFuse never accesses or stores full card numbers.
+          </p>
+
+          <h2>6. Your Privacy Rights (GDPR / UK GDPR / CCPA)</h2>
+          <p>
+            You may export your organization's FinOps ledger in CSV format at any time via <code>GET /api/export/csv</code>
+            or request access, correction, or deletion of hosted organization records by emailing
+            <a href="mailto:nguyennhanqng123@gmail.com">nguyennhanqng123@gmail.com</a>. We respond within five (5)
+            business days.
+          </p>
+
+          <h2>7. Operator Contact</h2>
+          <p>
+            <strong>Nguyen Thanh Nhan (NGrey9) — VeriStack Studio</strong><br>
+            Email: <a href="mailto:nguyennhanqng123@gmail.com">nguyennhanqng123@gmail.com</a><br>
+            Repository: <a href="https://github.com/NGrey9/runnerfuse" target="_blank" rel="noopener noreferrer">https://github.com/NGrey9/runnerfuse</a><br>
+            Studio Contact: <a href="https://ngrey9.github.io/veristack-studio/#contact" target="_blank" rel="noopener noreferrer">https://ngrey9.github.io/veristack-studio/#contact</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 <strong>Nguyen Thanh Nhan (NGrey9)</strong> · VeriStack Studio</div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./refund.html">Refund Policy</a>
+        <a href="mailto:nguyennhanqng123@gmail.com">nguyennhanqng123@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

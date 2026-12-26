@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RunnerFuse — AI-Agent CI Loop Circuit Breaker &amp; GitHub Actions FinOps Ledger</title>
+  <meta name="description" content="Open-source MIT GitHub App and zero-dependency Companion Action that detects runaway AI coding agent CI loops and halts GitHub Actions budget burn in real time.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">RF</span>
+        <span>
+          Runner<span class="brand-accent">Fuse</span>
+          <span class="brand-sub">MIT Open Source · VeriStack Studio</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#detectors">Detectors</a></li>
+          <li><a href="#calculator">Cost Calculator</a></li>
+          <li><a href="#quickstart">Quickstart</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#editions">Editions</a></li>
+          <li><a href="./privacy.html">Privacy</a></li>
+          <li><a class="btn btn-primary btn-sm" href="https://github.com/NGrey9/runnerfuse" target="_blank" rel="noopener noreferrer">GitHub Repo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          MIT Licensed · Node.js 24 + SQLite WAL · Zero-Dependency Companion Action
+        </span>
+        <h1>The Real-Time Circuit Breaker for Runaway AI Coding Agent CI Loops</h1>
+        <p class="hero-lead">
+          Autonomous coding agents (Claude Code, Codex, Copilot, Cursor, Dependabot) push, fail, and retry hundreds of
+          times while teams are asleep. <strong>RunnerFuse</strong> calculates exact GitHub Actions spend with pure
+          <code>BigInt</code> micro-cent math and cancels runaway workflows before they blow up your cloud CI bill.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/NGrey9/runnerfuse" target="_blank" rel="noopener noreferrer">Self-Host Free on GitHub (MIT · $0)</a>
+          <a class="btn btn-secondary" href="#quickstart">Docker &amp; Action Quickstart</a>
+          <a class="btn btn-secondary" href="https://ngrey9.github.io/veristack-studio/#contact" target="_blank" rel="noopener noreferrer">Enterprise CI FinOps Rollout</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Zero source code cloning or storage</span>
+          <span>✓ Constant-time HMAC-SHA256 webhooks</span>
+          <span>✓ Locked https://api.github.com canceller</span>
+          <span>✓ Dry-Run &amp; Active Kill modes</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics-strip" aria-label="Verified Architecture Highlights">
+      <div class="container metrics-grid">
+        <div class="metric-card">
+          <div class="metric-value tabular">BigInt 10⁻⁸ USD</div>
+          <div class="metric-label">Exact micro-cent billing across Linux 1x, Windows 2x, macOS 10x &amp; 4–64 core Larger Runners</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value tabular">4 Real-Time Rules</div>
+          <div class="metric-label">Rapid re-run loops, hard daily/monthly caps, matrix/macOS spikes &amp; force-push storms</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value tabular">0 Action Deps</div>
+          <div class="metric-label">Pure Node.js 24 Companion Action enforcing local &amp; live /api/preflight circuit checks</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value tabular">SHA-256 Chain</div>
+          <div class="metric-label">SQLite WAL FinOps ledger with hash-chained audit trail &amp; formula-safe CSV export</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="detectors" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>4 Real-Time AI Burn Patterns Stopped Automatically</h2>
+          <p>
+            Every <code>workflow_run</code>, <code>workflow_job</code>, and <code>push</code> webhook is evaluated in
+            real time against deterministic thresholds with a <code>CLOSED → OPEN → HALF_OPEN</code> state machine,
+            Manual Reset, and time-boxed Manual Override.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <span class="badge badge-danger">RULE 01</span>
+            <h3>Rapid Re-Run &amp; Retry Loops</h3>
+            <p>
+              Trips automatically when the same <code>(repo, branch, workflow)</code> executes &ge; 6 runs inside 15
+              minutes or hits consecutive AI agent/bot failure streaks (Claude, Codex, Copilot, Cursor, Dependabot).
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-danger">RULE 02</span>
+            <h3>Daily &amp; Monthly Hard Spend Caps</h3>
+            <p>
+              Tracks exact UTC spend using GitHub's <code>ceil(seconds / 60)</code> minute rounding across Standard and
+              4–64 core Larger Runners, firing an 80% early alert and 100% hard circuit trip.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-danger">RULE 03</span>
+            <h3>Matrix Fan-Out &amp; macOS Spikes</h3>
+            <p>
+              Detects matrix explosions (&gt; 20 parallel jobs), disallowed 10x macOS runners (<code>$0.080/min</code>),
+              oversized runner core counts, and hung jobs burning toward GitHub's 360-minute default timeout.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-danger">RULE 04</span>
+            <h3>Force-Push Thrashing</h3>
+            <p>
+              Identifies rapid force-push storms on active branches or pull requests and trips the circuit before
+              overlapping CI matrices multiply billable compute minutes.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive AI CI Loop Cost Calculator</h2>
+          <p>
+            Simulate how quickly an unattended retry loop burns GitHub Actions budget — and how much RunnerFuse saves
+            by tripping at run #6. Executes 100% locally in your browser using the same <code>BigInt</code> runner rates
+            as <code>src/core/pricing.ts</code>.
+          </p>
+        </div>
+
+        <div class="card calc-panel">
+          <form class="calc-form" aria-label="AI CI Loop Cost Estimator">
+            <label class="field" for="calc-runner">
+              GitHub-Hosted Runner Tier
+              <select id="calc-runner">
+                <option value="macos-std" selected>macOS Standard (10x · $0.080/min)</option>
+                <option value="macos-xl">macOS XLarge Apple Silicon (20x · $0.160/min)</option>
+                <option value="linux-2">Linux Standard (2-core · $0.008/min)</option>
+                <option value="windows-2">Windows Standard (2-core · $0.016/min)</option>
+                <option value="linux-16">Linux Larger x64 (16-core · $0.064/min)</option>
+                <option value="windows-32">Windows Larger x64 (32-core · $0.256/min)</option>
+              </select>
+            </label>
+
+            <label class="field" for="calc-minutes">
+              Billable Minutes per Job (1–360)
+              <input id="calc-minutes" type="number" min="1" max="360" value="15">
+            </label>
+
+            <label class="field" for="calc-matrix">
+              Parallel Matrix Jobs per Run (1–256)
+              <input id="calc-matrix" type="number" min="1" max="256" value="8">
+            </label>
+
+            <label class="field" for="calc-runs">
+              Unattended AI Loop Retries (1–1000)
+              <input id="calc-runs" type="number" min="1" max="1000" value="40">
+            </label>
+          </form>
+
+          <div class="calc-output" aria-live="polite">
+            <h3>Projected Exposure vs. Circuit Breaker</h3>
+            <div class="calc-stat">
+              <span class="calc-stat-label">Runner Billing Rate</span>
+              <span class="calc-stat-value tabular" id="out-rate">$0.080 / min</span>
+            </div>
+            <div class="calc-stat">
+              <span class="calc-stat-label">Cost per Workflow Run</span>
+              <span class="calc-stat-value tabular" id="out-per-run">$9.60 (120 billable min)</span>
+            </div>
+            <div class="calc-stat">
+              <span class="calc-stat-label">Unprotected Loop Exposure</span>
+              <span class="calc-stat-value danger tabular" id="out-runaway">$384.00</span>
+            </div>
+            <div class="calc-stat">
+              <span class="calc-stat-label">With RunnerFuse Breaker</span>
+              <span class="calc-stat-value tabular" id="out-protected">$57.60 (tripped at run #6)</span>
+            </div>
+            <div class="calc-stat">
+              <span class="calc-stat-label">Estimated Spend Prevented</span>
+              <span class="calc-stat-value ok tabular" id="out-saved">$326.40</span>
+            </div>
+            <div class="calc-stat">
+              <span class="calc-stat-label">Suggested Daily Cap</span>
+              <span class="calc-stat-value tabular" id="out-cap">$120.00 / day</span>
+            </div>
+            <p class="calc-note">
+              Estimates reflect published GitHub Actions per-minute private repository rates. Official billing is
+              determined exclusively by GitHub, Inc.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickstart" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Defense-in-Depth Quickstart</h2>
+          <p>
+            Deploy the self-hosted FinOps server with Docker or Node.js 24, then drop the zero-dependency Companion
+            Action at the top of expensive workflows.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <span class="badge">STEP 1 · COMPANION ACTION (0 DEPS)</span>
+            <h3>Preflight Guard in GitHub Actions</h3>
+            <pre><code>jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: RunnerFuse Preflight Circuit Breaker
+        uses: NGrey9/runnerfuse/action@v1
+        with:
+          api-url: ${{ vars.RUNNERFUSE_API_URL }}
+          api-key: ${{ secrets.RUNNERFUSE_API_KEY }}
+          block-macos: 'true'
+          max-attempt: '4'
+          fail-open: 'false'</code></pre>
+          </div>
+
+          <div class="card">
+            <span class="badge badge-ok">STEP 2 · SELF-HOSTED SERVER (DOCKER / NODE 24)</span>
+            <h3>Launch SQLite WAL Server Locally</h3>
+            <pre><code>git clone https://github.com/NGrey9/runnerfuse.git
+cd runnerfuse
+cp .env.example .env
+npm ci &amp;&amp; npm run build &amp;&amp; npm test
+npm start
+
+# Or build &amp; run the non-root Alpine Docker image:
+docker build -t runnerfuse:1.0.0 .
+docker run -d -p 3080:3080 -v runnerfuse-data:/data \
+  -e GITHUB_WEBHOOK_SECRET="$(openssl rand -hex 32)" \
+  -e RUNNERFUSE_API_KEY="$(openssl rand -hex 32)" \
+  runnerfuse:1.0.0</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="security" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Security-First Architecture</h2>
+          <p>
+            Every security boundary is enforced by automated unit, integration, and adversarial regression tests running
+            in CI on Linux and Windows.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Control Surface</th>
+                <th>Enforced Invariant</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GitHub Webhook Authenticity</strong></td>
+                <td>Constant-time <code>crypto.timingSafeEqual</code> verification of <code>X-Hub-Signature-256</code> against untouched raw wire bytes, plus delivery-ID deduplication.</td>
+              </tr>
+              <tr>
+                <td><strong>Origin-Locked Canceller</strong></td>
+                <td>Production cancel and PR/commit comment API calls are hardcoded to <code>https://api.github.com</code> with <code>^[A-Za-z0-9._-]+$</code> slug validation and <code>redirect: 'error'</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>Outbound Alert SSRF Guard</strong></td>
+                <td>Blocks HTTP, credentials in URLs, private/loopback/metadata IPv4, IPv6 ULA/link-local/IPv4-mapped/NAT64/Teredo/6to4, private DNS resolutions, and <code>3xx</code> redirects.</td>
+              </tr>
+              <tr>
+                <td><strong>Policy &amp; Tenant Isolation</strong></td>
+                <td><code>PUT /api/org/policy</code> returns <code>403 Forbidden</code> on billing/entitlement keys; circuit reset, override, and preflight endpoints block cross-org spoofing.</td>
+              </tr>
+              <tr>
+                <td><strong>Dashboard CSP &amp; CSV Safety</strong></td>
+                <td>Fail-closed <code>401</code> auth gate, strict CSP (<code>script-src 'self'</code>), zero <code>innerHTML</code>, CWE-1236 CSV formula neutralization, and SHA-256 hash-chained audit logs.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="editions" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Transparent MIT Open Source &amp; Commercial Options</h2>
+          <p>
+            No fabricated testimonials, no vanity logos, and no per-seat tax. Self-host the full MIT repository free
+            forever, or engage <strong>VeriStack Studio</strong> for managed onboarding and Enterprise CI FinOps rollouts.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card pricing-card">
+            <div>
+              <span class="badge badge-ok">OPEN SOURCE · MIT</span>
+              <h3>Community Self-Hosted</h3>
+              <div class="price tabular">$0 <span>/ forever</span></div>
+              <ul class="feature-list">
+                <li>Full TypeScript server &amp; SQLite WAL FinOps ledger</li>
+                <li>All 4 AI loop detectors (Dry-Run &amp; Active Kill)</li>
+                <li>Zero-dependency Companion GitHub Action</li>
+                <li>Workflow YAML static linter &amp; Docker image</li>
+                <li>GitHub Marketplace $0 free app manifest ready</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-secondary" href="https://github.com/NGrey9/runnerfuse" target="_blank" rel="noopener noreferrer">Clone on GitHub</a>
+            </div>
+          </article>
+
+          <article class="card pricing-card featured">
+            <div>
+              <span class="badge">MANAGED HOSTING · EARLY ACCESS</span>
+              <h3>Pro Org &amp; Scale</h3>
+              <div class="price tabular">$19–$49 <span>/ mo flat org (planned)</span></div>
+              <ul class="feature-list">
+                <li>Flat org pricing with zero per-developer seat tax</li>
+                <li>Managed HTTPS webhook endpoint &amp; backups</li>
+                <li>SSRF-guarded Slack, Discord &amp; JSON escalation alerts</li>
+                <li>Signed Polar.sh billing sync when self-serve launches</li>
+                <li>Direct onboarding &amp; setup support from maintainer</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://ngrey9.github.io/veristack-studio/#contact" target="_blank" rel="noopener noreferrer">Request Early Access</a>
+              <a class="btn btn-secondary" href="mailto:nguyennhanqng123@gmail.com?subject=RunnerFuse%20Managed%20Pro%2FScale%20Inquiry">Email Maintainer Directly</a>
+            </div>
+          </article>
+
+          <article class="card pricing-card">
+            <div>
+              <span class="badge">B2B FIXED-PRICE ENGAGEMENT</span>
+              <h3>Enterprise CI FinOps Rollout</h3>
+              <div class="price tabular">$5.5k–$15k <span>/ fixed-price SOW</span></div>
+              <ul class="feature-list">
+                <li>Dedicated VPC / Kubernetes self-hosted deployment</li>
+                <li>Custom runner rate tables &amp; multi-org FinOps reporting</li>
+                <li>Org-wide GitHub Actions workflow hardening audit</li>
+                <li>SIEM / Slack / PagerDuty integration &amp; runbooks</li>
+                <li>100% client IP on custom work + 14-day bug-fix warranty</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://ngrey9.github.io/veristack-studio/#contact" target="_blank" rel="noopener noreferrer">Book Scope via VeriStack Studio</a>
+              <a class="btn btn-secondary" href="mailto:nguyennhanqng123@gmail.com?subject=RunnerFuse%20Enterprise%20CI%20FinOps%20Inquiry">nguyennhanqng123@gmail.com</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        &copy; 2026 <strong>Nguyen Thanh Nhan (NGrey9)</strong> ·
+        <a href="https://ngrey9.github.io/veristack-studio/" target="_blank" rel="noopener noreferrer">VeriStack Studio</a> ·
+        MIT License · Zero-tracking static documentation site.
+      </div>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./refund.html">Refund Policy</a>
+        <a href="https://github.com/NGrey9/runnerfuse" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:nguyennhanqng123@gmail.com">nguyennhanqng123@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

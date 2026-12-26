@@ -1,0 +1,46 @@
+name: 'RunnerFuse Preflight Circuit Breaker'
+description: 'Zero-dependency preflight guard that stops runaway AI coding agent CI loops and budget overruns before heavy jobs execute.'
+author: 'Nguyen Thanh Nhan (NGrey9 / VeriStack Studio)'
+branding:
+  icon: 'shield'
+  color: 'blue'
+
+inputs:
+  api-url:
+    description: 'RunnerFuse server base URL (e.g. https://runnerfuse-server.example). If omitted, runs local policy checks only.'
+    required: false
+    default: ''
+  api-key:
+    description: 'RunnerFuse API key for authenticating with /api/preflight.'
+    required: false
+    default: ''
+  fail-open:
+    description: 'Allow workflow to proceed if RunnerFuse API is unreachable (true/false).'
+    required: false
+    default: 'false'
+  block-macos:
+    description: 'Locally block execution when RUNNER_OS is macOS (10x = $0.08/min guard).'
+    required: false
+    default: 'false'
+  max-attempt:
+    description: 'Locally block workflow if GITHUB_RUN_ATTEMPT exceeds this threshold (e.g. runaway retry loops).'
+    required: false
+    default: '5'
+  timeout-ms:
+    description: 'HTTP timeout in milliseconds when calling RunnerFuse API.'
+    required: false
+    default: '5000'
+
+outputs:
+  allowed:
+    description: 'Whether the job is allowed to proceed (true or false).'
+  circuit-state:
+    description: 'Current RunnerFuse circuit state (CLOSED, HALF_OPEN, or OPEN).'
+  reason:
+    description: 'Explanation of the preflight circuit breaker decision.'
+  daily-spend-usd:
+    description: 'Current UTC daily GitHub Actions spend reported by RunnerFuse.'
+
+runs:
+  using: 'node24'
+  main: 'dist/index.mjs'

@@ -1,0 +1,27 @@
+{
+  "name": "RunnerFuse",
+  "url": "https://ngrey9.github.io/runnerfuse/",
+  "hook_attributes": {
+    "url": "https://runnerfuse-server.example/webhooks/github",
+    "active": true
+  },
+  "redirect_url": "https://runnerfuse-server.example/",
+  "callback_urls": [
+    "https://runnerfuse-server.example/auth/github/callback"
+  ],
+  "setup_url": "https://runnerfuse-server.example/?setup=complete",
+  "description": "AI-Agent CI Loop Circuit Breaker & Real-Time GitHub Actions FinOps Cost Ledger. Automatically halts runaway Claude Code, Codex, Copilot, and bot retry loops before they burn thousands of dollars.",
+  "public": true,
+  "default_events": [
+    "workflow_run",
+    "workflow_job",
+    "push"
+  ],
+  "default_permissions": {
+    "actions": "write",
+    "issues": "write",
+    "pull_requests": "write",
+    "contents": "read",
+    "metadata": "read"
+  }
+}
