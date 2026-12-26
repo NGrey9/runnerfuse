@@ -5,6 +5,23 @@ All notable changes to **RunnerFuse** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-26
+
+### Added
+- **Live Polar.sh USD Checkouts for RunnerFuse Pro v1.0.0 (`docs/index.html`, `README.md`, `docs/terms.html`, `docs/refund.html`, `docs/privacy.html`):**
+  - Wired verified live USD checkout links via **Polar.sh (Merchant of Record)** with `target="_blank" rel="noopener noreferrer"` for **Indie FinOps Pack (`$39` one-time, License Key `RFUSE-...`, 3 activations)** and **Team Org FinOps Pack (`$129` one-time, License Key `RFUSE-TEAM-...`, 15 activations)**.
+  - Documented instant delivery of commercial License Keys plus the standalone zero-dependency **`runnerfuse-pro-v1.0.0.zip`** (`88,888 B`, SHA-256 `8350fad59b73526798cb0d2526c7a316a3c839362588af6c77c6b98300c2b9ae`) & **`.sha256`** checksum via Polar.sh File Download Benefit, kept strictly separate from this public MIT repository (`0` `pro-pack/` directories and `0` `.zip` archives).
+  - Preserved Strict CSP (`connect-src 'none'`), `0` `innerHTML`, `0` inline event handlers/styles, and `0` external CDNs across all GitHub Pages HTML/JS assets.
+- **Playwright Chromium Subpath Audit & Polar Link Verification (`tests/playwright-subpath-audit.py`, `tests/verify-repo.test.mjs`):**
+  - Added `/runnerfuse/` GitHub Pages subpath Playwright audit asserting `polarLinksVerified: 2`, `0px` horizontal overflow across Desktop (`1440x900`) and Mobile (`390x844`) on all 4 HTML pages, interactive Analyzer & Cost Calculator verification, and active XSS probe (`window.__xss === undefined`) on both live DOM and generated printable HTML reports.
+  - Hardened `tests/verify-repo.test.mjs` to enforce exact `2/2` allowlisted Polar.sh URLs, pinned Pro ZIP SHA-256 integrity metadata, `0` `pro-pack/` directories, and `0` `.zip` archive leaks.
+
+## [1.1.0] - 2026-12-26
+
+### Added
+- **Live GitHub Actions Cost & Circuit-Breaker Analyzer (`docs/index.html`, `docs/app.js`, `docs/styles.css`, `docs/favicon.svg`):**
+  - Zero-install, 100% client-side offline workflow YAML analyzer with 3 enterprise presets, 7 FinOps & supply-chain rules, `BigInt` monthly runaway waste estimator, 1-click Auto-Hardened YAML unified diff to `100/100 PASS`, and XSS-safe JSON/Printable HTML report exports under Strict CSP (`connect-src 'none'`).
+
 ## [1.0.0] - 2026-12-26
 
 ### Added

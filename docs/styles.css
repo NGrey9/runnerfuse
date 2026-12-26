@@ -1178,6 +1178,63 @@ pre code {
   gap: 0.55rem;
 }
 
+.price-sub {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 0.15rem 0 0.5rem;
+}
+
+.pro-sha-note {
+  margin-top: 1.25rem;
+  padding: 1rem 1.2rem;
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  font-size: 0.86rem;
+  color: var(--subtle);
+  overflow-wrap: anywhere;
+}
+
+.pro-sha-note code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.enterprise-strip {
+  margin-top: 1.15rem;
+  padding: 1.2rem 1.35rem;
+  border-radius: var(--radius);
+  background: linear-gradient(90deg, rgba(17, 28, 51, 0.96), rgba(13, 21, 38, 0.96));
+  border: 1px solid var(--border-strong);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.enterprise-strip-copy {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+.enterprise-strip-copy h3 {
+  margin: 0.25rem 0 0.35rem;
+  font-size: 1.06rem;
+}
+
+.enterprise-strip-copy p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.enterprise-strip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
 /* Security Table */
 .table-wrap {
   overflow-x: auto;

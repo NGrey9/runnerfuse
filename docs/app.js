@@ -1,7 +1,7 @@
 'use strict';
 
 /* ==========================================================================
-   RunnerFuse v1.1.0 — Live GitHub Actions Cost & Circuit-Breaker Analyzer
+   RunnerFuse v1.2.0 — Live GitHub Actions Cost & Circuit-Breaker Analyzer
    100% client-side offline engine · Exact BigInt micro-cent math · Zero CDNs
    Dual-mode UMD: browser DOM UI + Node.js unit-test exports
    ========================================================================== */
@@ -15,7 +15,7 @@
     root.RunnerFuseAnalyzer = api;
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
-  var ANALYZER_VERSION = '1.1.0';
+  var ANALYZER_VERSION = '1.2.0';
   var MICROCENTS_PER_USD = 100000000n;
   var MICROCENTS_PER_CENT = 1000000n;
   var SHA40_RE = /^[0-9a-f]{40}$/i;

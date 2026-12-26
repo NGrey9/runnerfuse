@@ -8,7 +8,7 @@
 [![Zero-Dep Action](https://img.shields.io/badge/Companion%20Action-0%20Dependencies-f59e0b.svg)](./action/action.yml)
 [![GitHub Pages](https://img.shields.io/badge/Docs-GitHub%20Pages-6366f1.svg)](https://ngrey9.github.io/runnerfuse/)
 
-**[Documentation & Cost Calculator](https://ngrey9.github.io/runnerfuse/)** · **[Privacy Policy](https://ngrey9.github.io/runnerfuse/privacy.html)** · **[Terms of Service](https://ngrey9.github.io/runnerfuse/terms.html)** · **[Security Policy](./SECURITY.md)** · **[VeriStack Studio](https://ngrey9.github.io/veristack-studio/)**
+**[Documentation & Live Analyzer](https://ngrey9.github.io/runnerfuse/)** · **[Pro Pack ($39 / $129 USD)](https://ngrey9.github.io/runnerfuse/#editions)** · **[Privacy Policy](https://ngrey9.github.io/runnerfuse/privacy.html)** · **[Terms of Service](https://ngrey9.github.io/runnerfuse/terms.html)** · **[Refund Policy](https://ngrey9.github.io/runnerfuse/refund.html)** · **[Security Policy](./SECURITY.md)** · **[VeriStack Studio](https://ngrey9.github.io/veristack-studio/)**
 
 ---
 
@@ -246,15 +246,23 @@ In line with OpenSSF transparency practices:
 
 ---
 
-## MIT Open Source vs. Managed & Enterprise B2B CI FinOps
+## MIT Open Source vs. RunnerFuse Pro v1.0.0 (Live Polar.sh USD) & Enterprise B2B
 
-The entire RunnerFuse server, FinOps ledger, workflow YAML linter, and Companion GitHub Action in this repository are licensed under the **MIT License** (`$0` forever to self-host).
+The entire RunnerFuse server, FinOps ledger, workflow YAML linter, v1.2.0 browser Analyzer, and Companion GitHub Action in this repository are licensed under the **MIT License** (`$0` forever to self-host). Commercial **RunnerFuse Pro v1.0.0** bundles are sold live in USD via **Polar.sh (Merchant of Record)** with instant License Key + verified archive delivery (kept strictly separate from this public MIT repository — `0` `pro-pack/` directories and `0` `.zip` archives in `NGrey9/runnerfuse`).
 
-| Offering | Scope & Delivery | Contact / Access |
+| Offering | Scope & Instant Delivery | Access / Live Checkout |
 | :--- | :--- | :--- |
-| **Community & Self-Hosted (`$0` · MIT)** | Full TypeScript server, SQLite WAL FinOps ledger, 4 AI loop detectors, YAML static linter, Docker image, and 0-dependency Companion Action. | Clone directly from [NGrey9/runnerfuse](https://github.com/NGrey9/runnerfuse) |
-| **Managed Pro / Team Hosting (Planned)** | Flat-rate per-org managed hosting (`$19/mo` Pro / `$49/mo` Scale, zero per-seat tax) with optional Polar.sh billing sync. Self-serve checkout is not yet live — reach out for early onboarding. | [VeriStack Studio Contact](https://ngrey9.github.io/veristack-studio/#contact) or [nguyennhanqng123@gmail.com](mailto:nguyennhanqng123@gmail.com) |
-| **B2B Enterprise CI FinOps Rollout (`$5,500–$15,000` Fixed-Price)** | Dedicated VPC/Kubernetes deployment, custom runner & enterprise billing tables, org-wide workflow hardening across repositories, SIEM/Slack escalation integration, and 14-day bug-fix warranty with 100% custom IP ownership. | [Request Scope via VeriStack Studio](https://ngrey9.github.io/veristack-studio/#contact) or [nguyennhanqng123@gmail.com](mailto:nguyennhanqng123@gmail.com) |
+| **Community & Self-Hosted (`$0` · MIT)** | Full TypeScript server, SQLite WAL FinOps ledger, 4 AI loop detectors, YAML static linter, Docker image, v1.2.0 Live Analyzer, and 0-dependency Companion Action. | Clone directly from [NGrey9/runnerfuse](https://github.com/NGrey9/runnerfuse) |
+| **RunnerFuse Pro — Indie FinOps Pack (`$39` USD one-time · Polar.sh MoR)** | Instant **`RFUSE-...` License Key** (`3` activations) + standalone zero-dependency **`runnerfuse-pro-v1.0.0.zip`** (`88,888 B`) & **`.sha256`**: Multi-Repo Org Policy Engine (up to 15 private repos, YAML/JSON, SHA-256 override trail), CFO FinOps Report Suite (CWE-1236 CSV, Executive Brief MD, SHA-256 JSON receipt), SSRF-hardened Slack Block Kit / PagerDuty v2 / MS Teams alert router + 3-Layer Zero-Leak redactor, SHA-pinned org workflows (`runnerfuse-org-guard.yml`, `runnerfuse-weekly-finops.yml`), and SRE/CFO playbooks. | **[Buy Indie FinOps Pack — $39 USD on Polar.sh](https://buy.polar.sh/polar_cl_GgOPdjmB2jJVqeBFtTG6yPl75nRbScQDl8KXu2HGcKp)** |
+| **RunnerFuse Pro — Team Org FinOps Pack (`$129` USD one-time · Polar.sh MoR)** | Instant **`RFUSE-TEAM-...` Org License Key** (`15` activations) + **`runnerfuse-pro-v1.0.0.zip`** (`88,888 B`) & **`.sha256`**: everything in Indie with **unlimited org repos & developer seats**, air-gapped **Ed25519 offline license envelope** support, strict AI coding agent fleet policy pack, global VAT/GST invoice, and 14-day refund guarantee. | **[Buy Team Org FinOps Pack — $129 USD on Polar.sh](https://buy.polar.sh/polar_cl_mQYGjLkcAirzHpv16nnM7lzfBu2PnouGH9Xx44cfo2W)** |
+| **B2B Enterprise CI FinOps Rollout (`$5,500–$15,000` Fixed-Price SOW)** | Dedicated VPC/Kubernetes deployment, custom runner & enterprise billing tables, org-wide workflow hardening across repositories, SIEM/Slack/PagerDuty escalation integration, and 14-day bug-fix warranty with 100% custom IP ownership. | [Request Scope via VeriStack Studio](https://ngrey9.github.io/veristack-studio/#services) or [nguyennhanqng123@gmail.com](mailto:nguyennhanqng123@gmail.com) |
+
+### Commercial Archive Integrity & Public MIT Isolation (`runnerfuse-pro-v1.0.0.zip`)
+
+- **Strict Isolation:** Commercial Pro Pack code, workflows, and playbooks are delivered exclusively through **Polar.sh File Download & License Key Benefits** (`0` `pro-pack/` directories and `0` `.zip` archives exist in this public MIT repository).
+- **Pinned Offline SHA-256 Verification:** After downloading `runnerfuse-pro-v1.0.0.zip` (`88,888 B`) and its companion `.sha256` from Polar.sh, verify integrity offline against:
+  `8350fad59b73526798cb0d2526c7a316a3c839362588af6c77c6b98300c2b9ae  runnerfuse-pro-v1.0.0.zip`
+- **14-Day Refund Guarantee:** All Polar.sh purchases include global VAT/GST invoicing and our [14-Day Refund Policy](https://ngrey9.github.io/runnerfuse/refund.html).
 
 ---
 

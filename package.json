@@ -1,6 +1,6 @@
 {
   "name": "runnerfuse",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "RunnerFuse — GitHub App & Companion Action: Real-Time AI-Agent CI Loop Circuit Breaker and GitHub Actions FinOps Cost Ledger",
   "type": "module",
   "main": "dist/index.js",
