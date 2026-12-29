@@ -8,7 +8,10 @@
 [![Zero-Dep Action](https://img.shields.io/badge/Companion%20Action-0%20Dependencies-f59e0b.svg)](./action/action.yml)
 [![GitHub Pages](https://img.shields.io/badge/Docs-GitHub%20Pages-6366f1.svg)](https://ngrey9.github.io/runnerfuse/)
 
-**[Documentation & Live Analyzer](https://ngrey9.github.io/runnerfuse/)** · **[Pro Pack ($39 / $129 USD)](https://ngrey9.github.io/runnerfuse/#editions)** · **[Privacy Policy](https://ngrey9.github.io/runnerfuse/privacy.html)** · **[Terms of Service](https://ngrey9.github.io/runnerfuse/terms.html)** · **[Refund Policy](https://ngrey9.github.io/runnerfuse/refund.html)** · **[Security Policy](./SECURITY.md)** · **[VeriStack Studio](https://ngrey9.github.io/veristack-studio/)**
+**[Live GitHub Actions Cost & Circuit Analyzer](https://ngrey9.github.io/runnerfuse/)** · **[Buy Indie FinOps (`$39` USD)](https://buy.polar.sh/polar_cl_GgOPdjmB2jJVqeBFtTG6yPl75nRbScQDl8KXu2HGcKp)** · **[Buy Team Org (`$129` USD)](https://buy.polar.sh/polar_cl_mQYGjLkcAirzHpv16nnM7lzfBu2PnouGH9Xx44cfo2W)** · **[Privacy](https://ngrey9.github.io/runnerfuse/privacy.html)** · **[Terms](https://ngrey9.github.io/runnerfuse/terms.html)** · **[Refund Policy](https://ngrey9.github.io/runnerfuse/refund.html)** · **[Security Policy](./SECURITY.md)** · **[VeriStack Studio](https://ngrey9.github.io/veristack-studio/)**
+
+> **Free MIT Core (`$0` Forever) + Optional Pro Pack (Live USD Checkout via Polar.sh Merchant of Record):**
+> Audit workflow YAML & simulate runaway AI-agent CI spend offline at **[ngrey9.github.io/runnerfuse](https://ngrey9.github.io/runnerfuse/)**, or unlock instant **License Key + `runnerfuse-pro-v1.0.0.zip` (`88,888 B`) & `.sha256`** via **[Indie FinOps (`$39` one-time)](https://buy.polar.sh/polar_cl_GgOPdjmB2jJVqeBFtTG6yPl75nRbScQDl8KXu2HGcKp)** or **[Team Org (`$129` one-time)](https://buy.polar.sh/polar_cl_mQYGjLkcAirzHpv16nnM7lzfBu2PnouGH9Xx44cfo2W)** (backed by our [14-Day Refund Policy](https://ngrey9.github.io/runnerfuse/refund.html)).
 
 ---
 
